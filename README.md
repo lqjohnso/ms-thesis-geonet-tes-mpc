@@ -2,12 +2,13 @@
 This repository contains code which simulates sub-optimal and optimal supervisory predictive controllers designed for 
 the DC Nanogrid + ReNEWW House networked geothermal with TES system. This is one of the main contributions of Liam Q. 
 Johnson's master's thesis, "Predictive Control of a Residential Geothermal Network with Thermal Energy Storage."
+
 --------------------------------------------------------
 
 INSTALLATION
 ------------
 
-The latest version of ms-thesis-geonet-tes-mpc can be downloaded in .zip format through the code or packages dialog on 
+The latest version of ms-thesis-geonet-tes-mpc can be downloaded in .zip format through the code or releases dialog on 
 the repo [homepage](https://github.com/lqjohnso/ms-thesis-geonet-tes-mpc).
 
 SETUP
@@ -27,7 +28,7 @@ increase the perceived thermal load modeling error excessively and underestimate
 
 Once the .env file is created and datafiles are in the correct directories, the software can be run from \_\_main\_\_.py from the
 console or from your IDE of choice. The overall simulation configuration is determined by the models, output, and scenario configuration
-files that are referenced in \_\_main\_\_.py under "Configuration" -> "Set config filenames to use for simulation." 
+files that are referenced in \_\_main\_\_.py under "Configuration" &rarr; "Set config filenames to use for simulation." 
 The usage of these files is disclosed in the following section.
 
 CONFIGURATION
@@ -40,9 +41,9 @@ type as demonstrated below. Generic config file names are used to represent each
 multiple versions of each config may be created for different simulations. For example, scenario_config_48h_heat.toml is a 
 version of scenario_config.toml used for a 48-hour design heating condition.
 
-1. models_config.toml -> models.py
-2. output_config.toml -> output.py
-3. scenario_config.toml -> scenario.py
+1. models_config.toml &rarr; models.py
+2. output_config.toml &rarr; output.py
+3. scenario_config.toml &rarr; scenario.py
 
 For instance, information about the variable cop_map_heat under gshp in models_config.toml can be found in the class HeatPump
 in models.py. Doing a simple search of the variable name in models.py should also be sufficient, but ensure that the 
@@ -72,7 +73,8 @@ platform is implemented. Further detail can be found in the accompanying master'
 TROUBLESHOOTING
 ------------
 
-In case of any issues or questions, feel free to reach out to me at liamqjohnson@protonmail.com.
+In case of any issues or questions, feel free to reach out to me at
+[liamqjohnson@protonmail.com](mailto:liamqjohnson%40protonmail.com?subject=ms-thesis-geonet-tes-mpc%20Troubleshooting).
 
 CITATIONS
 ------------
